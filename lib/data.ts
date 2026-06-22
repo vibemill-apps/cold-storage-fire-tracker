@@ -27,3 +27,4 @@ export const fireData = {
     { date: 'Jun 23', time: 'Current', event: 'Six days active; containment estimated at ~40%. Firefighting operations continue 24/7.' },
   ],
 };
+// works
