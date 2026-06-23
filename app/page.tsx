@@ -9,7 +9,7 @@ export default function DashboardPage() {
   const [activeTab, setActiveTab] = useState<'overview' | 'timeline'>('overview');
 
   return (
-    <main className="min-h-screen bg-slate-950 text-slate-100 p-4 md:p-6 lg:p-8">
+    <main className="min-h-screen bg-slate-850 text-slate-100 p-4 md:p-6 lg:p-8">
       {/* Header */}
       <header className="mb-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
         <div>
